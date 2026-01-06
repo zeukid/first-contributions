@@ -34,6 +34,7 @@
 - [Navaneeth Krishnan S](https://github.com/JustAnOrangeCat) - To anybody reading - hope you have an amazing time contributing to opensource projects!!
 -[Shikshith](https://github.com/Shikshith05)-Learning open source contributions !!!
 - [Paulin Junior] (https://github.com/PaulinJ) - Hello guys, cheers! 
+- [Jimi Hendrix](I wish I was alive today)
 - [Loann Demaisons](https://github.com/lolasurleweb) - Hi everyone!
 - [Sparsh](https://github.com/sp4rsh-s) - my first open source contribution!!!
 - [Sojhal](https://github.com/sojhals) - My first contribution!!
